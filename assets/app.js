@@ -10,7 +10,7 @@
   const isWorking = (g) => g.status === "in-progress";
   const isReady = (g) => g.available && !isWorking(g);
   const statusLabel = (g) => isWorking(g) ? "작업 중" : g.available ? "배포 중" : "등록 준비";
-  const platformNames = {NES:"패미컴 / NES",PS1:"PlayStation",PSP:"PSP",GBA:"Game Boy Advance",NDS:"Nintendo DS",ARCADE:"아케이드",PC:"Windows",SWITCH:"Nintendo Switch",PCE:"PC Engine"};
+  const platformNames = {NES:"패미컴 / NES",PS1:"PlayStation",PSP:"PSP",GBA:"Game Boy Advance",NDS:"Nintendo DS",ARCADE:"아케이드",PC:"Windows",SWITCH:"Nintendo Switch",PCE:"PC Engine",XBOX:"Xbox"};
   const state = {platform:"ALL",query:"",available:false,sort:"available"};
   const esc = (s) => String(s).replace(/[&<>"']/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const normalize = (s) => String(s).normalize("NFKC").toLocaleLowerCase("ko").replace(/[\s_~:·—-]+/g,"");
@@ -27,7 +27,7 @@
     heroImage.alt = `${game.title} — ${game.screenshot.caption}`;
   }
   const imageTag = (g) => `<img src="${esc(g.screenshot.src)}" width="${Number(g.screenshot.width)}" height="${Number(g.screenshot.height)}" loading="lazy" decoding="async" alt="${esc(g.title)} — ${esc(g.screenshot.caption)}">`;
-  const mediaType = (g) => ({NES:"famicom",GBA:"advance",NDS:"ds",SWITCH:"switch",PS1:"disc",PSP:"umd",PCE:"disc",PC:"box",ARCADE:"arcade"}[g.platform] || "famicom");
+  const mediaType = (g) => ({NES:"famicom",GBA:"advance",NDS:"ds",SWITCH:"switch",PS1:"disc",PSP:"umd",PCE:"disc",XBOX:"disc",PC:"box",ARCADE:"arcade"}[g.platform] || "famicom");
   const pack = (g) => `<span class="pack-shell media-${mediaType(g)}"><span class="pack-grip" aria-hidden="true"></span><span class="pack-label"><span class="pack-system">${esc(platformNames[g.platform] || g.platform)} <span>한글 패치</span></span><span class="pack-art">${hasImage(g)?imageTag(g):'<span class="pack-no-image">사진은 조금만 기다려 줘!</span>'}</span><span class="pack-label-title">${esc(g.title)}</span><span class="pack-label-bottom" aria-hidden="true">akuma815 <span>우리들의 작은 게임방</span></span></span><span class="pack-screw screw-left" aria-hidden="true"></span><span class="pack-screw screw-right" aria-hidden="true"></span><span class="pack-contacts" aria-hidden="true"></span></span>`;
   const photo = (g) => `<button type="button" class="pack-pick" data-details="${esc(g.id)}" aria-label="${esc(g.title)} 팩을 게임기에 넣고 소개 보기" aria-haspopup="dialog">${pack(g)}<span class="pack-prompt" aria-hidden="true">이 팩으로 할래? <span>꽂아 보기 ↗</span></span></button>`;
   const availableCount = games.filter(isReady).length;

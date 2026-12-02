@@ -710,6 +710,36 @@
         "sourceNote": "2026-10-30 동결 current27의 실제 PPSSPP 타이틀 메뉴. v1.0 ISO의 게임 80파일과 같은 구성의 폴더 실행 캡처이며, ISO 실행 캡처나 전체 플레이 검수 증거는 아닙니다.",
         "preservation": "Original full PNG copied unchanged; no crop, retouch, rescale or format conversion."
       }
+    },
+    {
+      "id": "xbox-kung-fu-chaos-kr-patch",
+      "title": "쿵푸 카오스",
+      "english": "Kung Fu Chaos",
+      "platform": "XBOX",
+      "description": "엉터리 감독 샤오 팅의 영화 촬영장에서 최대 넷이서 치고받는 난장판 액션이야! 감독이 쉴 새 없이 떠드는 말까지 전부 한글 자막으로 보여 줄게.",
+      "version": "v1.0",
+      "available": true,
+      "repository": "https://github.com/akuma815/xbox-kung-fu-chaos-kr-patch",
+      "release": "https://github.com/akuma815/xbox-kung-fu-chaos-kr-patch/releases/tag/v1.0",
+      "notes": [
+        "Xbox 『Kung Fu Chaos』(USA, Asia) 원본 ISO 전용이야. 받은 zip을 풀고 원본 ISO를 「패치 적용.cmd」에 끌어다 놓으면 새 한글 ISO를 만들어.",
+        "메뉴·HUD·캐릭터 소개를 한글로 바꾸고, 음성으로만 나오던 대사 1,240줄(감독 750줄, 캐릭터·스님 490줄)에 말하는 사람 이름이 붙은 자막을 달았어.",
+        "대사가 겹치면 두 줄까지 같이 보여 주고, 메뉴 화면·파이널 컷에도 자막이 나와. 섬 장면 대사는 큰 글씨로 나와.",
+        "xemu에서 확인했어. 실제 Xbox 본체와 전체 완주는 검증하지 않았어. 챌린지 결과 화면처럼 원래 음성이 없는 곳은 자막도 없어."
+      ],
+      "screenshot": {
+        "src": "assets/screenshots/xbox-kung-fu-chaos-kr-patch.png",
+        "caption": "타이틀 화면 · 시작 안내 한글",
+        "kind": "runtime",
+        "width": 1270,
+        "height": 928,
+        "source": "Games/Kung Fu Chaos/Title.png",
+        "sourceSHA256": "8e8e35f41f16361ce783df47efc96355915ca182968a80799d8b7ba54eacf058",
+        "assetSHA256": "8e8e35f41f16361ce783df47efc96355915ca182968a80799d8b7ba54eacf058",
+        "pixelSHA256": "a3daa198a031d33e5afa1278e622d730de2176d2e133fc44be88e29a6a3b9c07",
+        "sourceNote": "2026-12-02 사용자가 xemu에서 v1.0 한글 ISO(SHA-256 6c79b1fd…de46)를 실행해 촬영한 타이틀 화면. 로고와 저작권 표기는 원문이며 시작 안내는 한글입니다. 전체 플레이 검증 증거는 아닙니다.",
+        "preservation": "Original full PNG copied unchanged; no crop, retouch, rescale or format conversion."
+      }
     }
   ]
 }

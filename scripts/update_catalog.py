@@ -15,7 +15,7 @@ def main():
     if args.from_publication:
         plan=json.loads((args.from_publication/'publication_plan.json').read_text(encoding='utf-8'))
         published=json.loads((args.from_publication/'published.json').read_text(encoding='utf-8'))
-        platform={'nes':'NES','ps1':'PS1','psp':'PSP','gba':'GBA','nds':'NDS','arcade':'ARCADE','pc':'PC','switch':'SWITCH','pce':'PCE'}
+        platform={'nes':'NES','ps1':'PS1','psp':'PSP','gba':'GBA','nds':'NDS','arcade':'ARCADE','pc':'PC','switch':'SWITCH','pce':'PCE','xbox':'XBOX'}
         data={'checkedAt':'2026-10-16','owner':'akuma815','games':[]}
         for s in plan:
             is_public=s['slug'] in published
