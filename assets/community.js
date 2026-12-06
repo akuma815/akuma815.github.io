@@ -10,7 +10,7 @@
   let active = "intro";
   let controller = null;
   let requestNumber = 0;
-  const safeGame = g => g && /^[a-z0-9-]+$/.test(g.id) && g.repository === `https://github.com/akuma815/${g.id}`;
+  const safeGame = g => g && /^[A-Za-z0-9-]+$/.test(g.id) && g.repository === `https://github.com/akuma815/${g.id}`;
   const text = (tag, value, className) => {
     const node = document.createElement(tag);
     node.textContent = String(value || "");

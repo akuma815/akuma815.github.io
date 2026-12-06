@@ -15,7 +15,7 @@
     if (url.searchParams.has("game")) return url.searchParams.get("game");
     if (!url.pathname.startsWith(root.pathname)) return null;
     const relative=url.pathname.slice(root.pathname.length);
-    const match=relative.match(/^games\/([a-z0-9-]+)\/(?:index\.html)?$/);
+    const match=relative.match(/^games\/([A-Za-z0-9-]+)\/(?:index\.html)?$/);
     return match?match[1]:null;
   }
   window.PATCH_LINKS={

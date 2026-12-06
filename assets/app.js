@@ -16,7 +16,7 @@
   const normalize = (s) => String(s).normalize("NFKC").toLocaleLowerCase("ko").replace(/[\s_~:·—-]+/g,"");
   const validUrl = (url) => typeof url === "string" && /^https:\/\/github\.com\/akuma815\/[a-zA-Z0-9._/-]+$/.test(url);
   const safeLink = (url,label,className="") => validUrl(url) ? `<a class="${esc(className)}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>` : "";
-  const hasImage = (g) => g.screenshot && /^assets\/screenshots\/[a-z0-9-]+\.(png|webp)$/.test(g.screenshot.src);
+  const hasImage = (g) => g.screenshot && /^assets\/screenshots\/[A-Za-z0-9-]+\.(png|webp)$/.test(g.screenshot.src);
   const heroImage = $("hero-game-image");
   const heroGames = games.filter(g => g.available && hasImage(g));
   if (heroImage && heroGames.length) {

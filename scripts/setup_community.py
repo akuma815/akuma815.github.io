@@ -33,7 +33,7 @@ def api(path, method='GET', data=None, missing=False):
 
 def inspect_repo(game):
     slug = game['id']
-    if not re.fullmatch(r'[a-z0-9-]+', slug) or game.get('repository') != 'https://github.com/akuma815/' + slug:
+    if not re.fullmatch(r'[A-Za-z0-9-]+', slug) or game.get('repository') != 'https://github.com/akuma815/' + slug:
         raise ValueError('Only catalogued public akuma815 game repositories are supported')
     path = 'repos/akuma815/' + slug
     repo = api(path)
