@@ -747,15 +747,15 @@
       "english": "OpenYAMM (Might and Magic VI-IX / World of Xeen / Hesper)",
       "platform": "PC",
       "description": "고전 명작 마이트 앤 매직 6~9편과 월드 오브 진, 헤스퍼까지 현대 엔진으로 한꺼번에 즐기는 OpenYAMM 한글 패치야! 원클릭 설치로 컷신 자막까지 편하게 적용해 봐.",
-      "version": "v3.11-kr.1",
+      "version": "v3.13-kr.1",
       "available": true,
       "repository": "https://github.com/akuma815/OpenYAMM-Korean",
-      "release": "https://github.com/akuma815/OpenYAMM-Korean/releases/tag/v3.11-kr.1",
+      "release": "https://github.com/akuma815/OpenYAMM-Korean/releases/tag/v3.13-kr.1",
       "notes": [
-        "OpenYAMM 3.11 공식 언어 팩 규격(languages/ko)이라 실행 파일을 건드리지 않고 기존 세이브·설정과 공식 업데이터를 그대로 유지해.",
+        "OpenYAMM 3.13 공식 언어 팩 규격(languages/ko)이라 실행 파일을 건드리지 않고 기존 세이브·설정과 공식 업데이터를 그대로 유지해.",
         "Windows용 EXE 설치 파일에서 MM6–MM9 컷신 22개 한국어 자막 자동 합성을 옵션으로 고를 수 있어. 체크를 끄면 텍스트·나눔명조 폰트만 2초 만에 설치돼.",
-        "기존 커뮤니티 번역본(munument1)을 기반으로 AI 번역을 활용해 전 월드 35,161건 누락 없이 채우고 1차 윤문했어. 누락 0건이지 완벽 검수 완료는 아니라서, 오역·어색한 표현은 제보해 주면 계속 다듬을게.",
-        "공식 3.11 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름과 MM8 여관 고용 이름란은 영문으로 나올 수 있어. (공식 업스트림에 개선 제보 완료)"
+        "기존 커뮤니티 번역본(munument1)을 기반으로 AI 번역을 활용해 전 월드 35,504건 누락 없이 채우고 1차 윤문했어. 누락 0건이지 완벽 검수 완료는 아니라서, 오역·어색한 표현은 제보해 주면 계속 다듬을게.",
+        "공식 3.13 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름과 MM8 여관 고용 이름란은 영문으로 나올 수 있어. (공식 업스트림에 개선 제보 완료)"
       ],
       "screenshot": {
         "src": "assets/screenshots/OpenYAMM-Korean.png",
