@@ -351,5 +351,18 @@
     "sourceNote": "2026-12-06 OpenYAMM 3.10 한국어 패치(v3.10-kr.1) 적용 타이틀 화면. 나눔명조 폰트와 한국어 메뉴가 반영된 실행 화면입니다.",
     "providedBy": "user",
     "attachmentDate": "2026-12-06"
+  },
+  "psp-ikuze-gensan-kr-patch": {
+    "src": "assets/screenshots/psp-ikuze-gensan-kr-patch.png",
+    "caption": "한글 타이틀 화면",
+    "kind": "runtime",
+    "width": 2000,
+    "height": 1133,
+    "source": "Games/Ikuze Gen-san - Yuuyake Daiku Monogatari/img/title.jpg",
+    "sourceSHA256": "2c375287ffa88bfc9460425ed8fc59985bda14f46a72e7e277961183f451aa36",
+    "assetSHA256": "2c375287ffa88bfc9460425ed8fc59985bda14f46a72e7e277961183f451aa36",
+    "sourceNote": "2026-12-18 사용자가 PPSSPP에서 v1.0 한글 패치 적용 ISO를 실행해 촬영한 한글 타이틀 화면입니다.",
+    "providedBy": "user",
+    "attachmentDate": "2026-12-18"
   }
 }

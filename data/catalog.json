@@ -770,6 +770,35 @@
         "providedBy": "user",
         "attachmentDate": "2026-12-06"
       }
+    },
+    {
+      "id": "psp-ikuze-gensan-kr-patch",
+      "title": "가자! 겐씨 ～석양의 목수 이야기～",
+      "english": "Ikuze! Gen-san - Yuuyake Daiku Monogatari",
+      "platform": "PSP",
+      "description": "베란메 마을의 열혈 목수 겐씨와 함께 거대 망치를 휘두르며 악덕 건설사 쿠로모쿠파에 맞서는 횡스크롤 액션 게임이야! 9가지 직업 변신과 유쾌한 에도 사투리, 동영상 자막까지 모두 한국어로 즐겨 보자!",
+      "version": "v1.0",
+      "available": true,
+      "repository": "https://github.com/akuma815/psp-ikuze-gensan-kr-patch",
+      "release": "https://github.com/akuma815/psp-ikuze-gensan-kr-patch/releases/tag/v1.0",
+      "notes": [
+        "PSP 『가자! 겐씨 ～석양의 목수 이야기～』(ULJS-00141 v1.01, 국내 정발·일본판 동일 데이터) 원본 ISO 전용이야. 배포 zip의 GUI 패처(.exe)에 원본 ISO를 끌어다 놓으면 자동으로 검증하고 한글 ISO를 만들어 줘.",
+        "본편 텍스트 100%(2,217항목)와 전용 커스텀 한글 폰트(RiaSans-Bold PGF0), UI·메뉴·직업 카드 72종, 스테이지 3D 배경 간판 27곳, 인게임 동영상 3편(오프닝·엔딩·특전 애니메이션) 한글 자막까지 반영했어.",
+        "PPSSPP 실플레이 검수를 거쳐 오역·직역체와 UI 겹침을 다듬었어. 실제 PSP 본체 및 전 엔딩 완주 검증은 아직 진행 전이야."
+      ],
+      "screenshot": {
+        "src": "assets/screenshots/psp-ikuze-gensan-kr-patch.png",
+        "caption": "한글 타이틀 화면",
+        "kind": "runtime",
+        "width": 2000,
+        "height": 1133,
+        "source": "Games/Ikuze Gen-san - Yuuyake Daiku Monogatari/img/title.jpg",
+        "sourceSHA256": "2c375287ffa88bfc9460425ed8fc59985bda14f46a72e7e277961183f451aa36",
+        "assetSHA256": "2c375287ffa88bfc9460425ed8fc59985bda14f46a72e7e277961183f451aa36",
+        "sourceNote": "2026-12-18 사용자가 PPSSPP에서 v1.0 한글 패치 적용 ISO를 실행해 촬영한 한글 타이틀 화면입니다.",
+        "providedBy": "user",
+        "attachmentDate": "2026-12-18"
+      }
     }
   ]
 }
