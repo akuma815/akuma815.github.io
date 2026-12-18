@@ -1,5 +1,5 @@
 window.PATCH_CATALOG = {
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "owner": "akuma815",
   "games": [
     {
